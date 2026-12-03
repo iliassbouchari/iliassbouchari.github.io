@@ -40,6 +40,34 @@ Where the [portfolio](https://github.com/iliassbouchari/cv-v2) explains the work
 
 Plus FR / EN and light / dark switches, remembered between visits, and a layout that prints properly (no chrome, no animation in the printed page).
 
+### Visual walkthrough
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/language-switch-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/language-switch-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/language-switch-mobile.svg">
+  <img src="assets/wabi-motion/language-switch.svg" width="100%" alt="Two document layouts linked by a signal, one labeled FR and one EN. The original WABI character points to fr and en.">
+</picture>
+
+<details>
+<summary>Two more visual guides</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/print-to-pdf-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/print-to-pdf-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/print-to-pdf-mobile.svg">
+  <img src="assets/wabi-motion/print-to-pdf.svg" width="100%" alt="A document sends a signal to a one-page PDF card. The original WABI character keys in the pdf export.">
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/recruiter-index-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/recruiter-index-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/recruiter-index-mobile.svg">
+  <img src="assets/wabi-motion/recruiter-index.svg" width="100%" alt="Four indexed rows summarize the sections of the CV. The original WABI character checks the cv sections.">
+</picture>
+
+</details>
+
 ## Repo map
 
 | File | Role |
